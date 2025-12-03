@@ -1,0 +1,35 @@
+Sistema de Loja - Console em Java
+
+Este projeto implementa um sistema simples de loja em Java, utilizando Programação Orientada a Objetos (POO) e tratamento de exceções para garantir a robustez do programa.
+
+O que o projeto faz?
+O sistema permite:
+Cadastrar produtos (com nome, preço, quantidade e categoria).
+Listar todos os produtos disponíveis.
+Realizar a venda de produtos, diminuindo o estoque.
+
+Estrutura Principal
+O projeto é organizado no pacote loja e possui as seguintes classes:
+Aplicacao.java: Contém o menu interativo e a lógica principal do programa.
+Loja.java: Gerencia a coleção de produtos.
+Produto.java: Representa o item a ser vendido.
+Categoria.java: Define a categoria do produto.
+PrecoInvalidoException.java: Uma exceção personalizada para tratar a regra de negócio de preço negativo.
+
+Onde foram usados os blocos TRY/CATCH
+Os blocos try/catch foram usados na classe principal (Aplicacao.java) para evitar que o programa pare de funcionar (trave) devido a erros do usuário ou violações de regras de negócio.
+
+Local da Aplicação
+Exceções Tratadas
+Motivo
+Menu Principal
+NumberFormatException
+Evita erro se o usuário digitar algo que não seja um número na escolha da opção.
+Cadastro de Produto
+NumberFormatException, PrecoInvalidoException, IllegalArgumentException
+Trata erros de digitação em números, preços negativos (exceção personalizada) e dados inválidos (como categoria vazia ou quantidade negativa).
+Venda de Produto
+NumberFormatException, IllegalArgumentException
+Trata erros de digitação na quantidade e a tentativa de vender mais do que o estoque disponível.
+
+
